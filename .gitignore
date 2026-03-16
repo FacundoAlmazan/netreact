@@ -1,4 +1,16 @@
+# .NET
+bin/
+obj/
+
+# node
 node_modules/
+
+# editor
+.vscode/
+.idea/
+
+# env
+.envnode_modules/
 dist/
 build/
 bin/
